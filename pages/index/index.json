@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "",
+  "navigationStyle": "custom",
+  "backgroundColor": "#F7F4ED",
+  "backgroundColorTop": "#F7F4ED",
+  "backgroundColorBottom": "#F7F4ED",
+  "usingComponents": {
+    "comp": "../../comp"
+  }
+}

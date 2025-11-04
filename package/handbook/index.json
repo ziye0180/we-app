@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "AI实操手册",
+  "navigationBarBackgroundColor": "#F7F4ED",
+  "backgroundColor": "#F7F4ED",
+  "usingComponents": {
+    "comp": "../../comp"
+  }
+}

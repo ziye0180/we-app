@@ -1,0 +1,49 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/member/index",
+    "pages/profile/index"
+  ],
+  "subPackages": [
+    {
+      "root": "package",
+      "pages": [
+        "handbook/index",
+        "checkin/index",
+        "article/detail"
+      ]
+    }
+  ],
+  "tabBar": {
+    "color": "#2C2C2C",
+    "selectedColor": "#FF6B35",
+    "backgroundColor": "#F7F4ED",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "assets/tabbar/index.png",
+        "selectedIconPath": "assets/tabbar/index.png"
+      },
+      {
+        "pagePath": "pages/member/index",
+        "text": "会员专区",
+        "iconPath": "assets/tabbar/member.png",
+        "selectedIconPath": "assets/tabbar/member.png"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "我的",
+        "iconPath": "assets/tabbar/profile.png",
+        "selectedIconPath": "assets/tabbar/profile.png"
+      }
+    ]
+  },
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#F7F4ED",
+    "navigationBarTitleText": "AI觉醒派",
+    "navigationBarTextStyle": "black"
+  }
+}

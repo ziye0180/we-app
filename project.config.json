@@ -1,0 +1,15 @@
+{
+  "miniprogramRoot": "./",
+  "projectname": "taro-weapp",
+  "description": "基于 Taro 4.x + React 18 + NutUI 的微信小程序",
+  "appid": "wxc740e7a42d2dfc6b",
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "enhance": true,
+    "compileHotReLoad": false,
+    "postcss": false,
+    "minified": false
+  },
+  "compileType": "miniprogram"
+}
